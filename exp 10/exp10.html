@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-commerce Navbar</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        /* Logo */
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: orange;
+        }
+
+        /* Menu */
+        .menu {
+            display: flex;
+            gap: 25px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .menu a:hover {
+            color: orange;
+        }
+
+        /* Buttons */
+        .buttons button {
+            padding: 8px 15px;
+            margin-left: 8px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .cart {
+            background-color: orange;
+            color: white;
+        }
+
+        .login {
+            background-color: white;
+            color: black;
+        }
+
+        /* Mobile View */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .menu {
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+            }
+
+            .buttons {
+                text-align: center;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">
+            MyShop
+        </div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="buttons">
+            <button class="cart">Cart</button>
+            <button class="login">Login</button>
+        </div>
+
+    </div>
+    <h1>Welcome to ShopEasy!</h1>
+    <p> Your one-stop destination for all your shopping needs.</p>
+
+</body>
+</html>
